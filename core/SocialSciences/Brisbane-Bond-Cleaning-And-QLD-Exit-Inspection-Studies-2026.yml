@@ -1,0 +1,44 @@
+---
+title: Brisbane Rental Exit Inspection & Bond Cleaning Transparency Studies (2026, QLD)
+homepage: https://github.com/jeremy665/brisbane-tenancy-benchmarks
+category: SocialSciences
+description: >-
+  Two revalidated December 2026 CC-BY-4.0 empirical audits covering both sides
+  of Queensland residential tenancy handovers across Greater Brisbane:
+  (1) 42 distinct Queensland property management agency vacate checklists
+  (21 downloadable PDFs and 21 agency web guides) coded for QLD RTA Form 14a
+  omissions (83%), 3-business-day RTRA Act 2008 s.66(4) rule omissions (81%),
+  carpet steam cleaning clauses (64%; 19% blanket demand), licensed pet flea
+  certificate requirements (55%), fair wear mentions (55%), cleaner panel
+  promotion (19% vs 10% open choice), and 8 inspection fail points;
+  (2) 72 readable Greater Brisbane bond cleaning websites coded for upfront
+  full-property AUD pricing disclosure (56% omit), GST clarity (83% omit),
+  written numeric re-clean windows (32% of guarantee claimers omit), Form 14a
+  citation (6%), and 11-digit ABN publication (14%). JSON & npm package included.
+version: 1.3.1
+keywords: rental housing, residential tenancy, Queensland, Brisbane, Australia, property management, consumer transparency, pricing disclosure, open data
+temporal: 2026
+spatial: Greater Brisbane, Queensland, Australia
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: irregular
+specification: https://github.com/jeremy665/brisbane-tenancy-benchmarks/blob/main/README.md
+data_quality: true
+data_dictionary: https://github.com/jeremy665/brisbane-tenancy-benchmarks/blob/main/README.md
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Bond Clean Brisbane
+    web: https://bondcleanbrisbane.com/
+organization:
+  - name: Bond Clean Brisbane
+    web: https://bondcleanbrisbane.com/
+issued_time: 2026.12
+sources:
+  - name: Structured CC-BY-4.0 JSON bundle (42 QLD agencies, 72 Brisbane operators, 29 suburbs)
+    access_url: https://jeremy665.github.io/brisbane-tenancy-benchmarks/benchmarks-v1.3.1.json
+references:
+  - title: "2026 Brisbane Property Manager Exit Inspection Study (42 QLD Agencies)"
+    reference: https://bondcleanbrisbane.com/brisbane-property-manager-exit-inspection-study-2026/
+  - title: "2026 Brisbane Bond Cleaning Pricing & Transparency Study (72 Operators)"
+    reference: https://bondcleanbrisbane.com/brisbane-bond-cleaning-transparency-study-2026/
