@@ -1,0 +1,33 @@
+---
+title: Australian Privacy Act APP 1.7-1.9 Automated Decision-Making Register & Disclosures (December 2026)
+homepage: https://theaiconsultancy.com.au/automated-decision-register-australia/
+category: Government
+description: Open CC-BY-4.0 record-level dataset auditing public Australian privacy policy automated decision-making (ADM) disclosures, solely vs computer-assisted wording, explicit APP 1.7-1.9 citations, and verified Australian customer human-review routes across 97 major Australian organisations (167 URLs checked) following the 10 December 2026 Privacy Act commencement.
+version: 1.0
+keywords: Australia, Privacy Act 1988, APP 1.7, APP 1.8, automated decision making, AI transparency, privacy policy audit, public interest data
+temporal: 2026
+spatial: Australia
+access_level: public
+data_quality: true
+data_dictionary: https://theaiconsultancy.com.au/datasets/manifest.json
+language: en
+license: CC BY 4.0
+publisher:
+  - name: The AI Consultancy Australia
+    web: https://theaiconsultancy.com.au/
+organization:
+  - name: The AI Consultancy Australia
+    web: https://theaiconsultancy.com.au/
+issued_time: 2026-12-19
+sources:
+  - name: Australian Automated Decision Review Register (97 Verified Orgs, Day 9 CSV)
+    access_url: https://theaiconsultancy.com.au/datasets/au-automated-decision-register-2026-12-19.csv
+  - name: Australian Automated Decision Review Register (97 Verified Orgs, Day 9 JSON)
+    access_url: https://theaiconsultancy.com.au/datasets/au-automated-decision-register-2026-12-19.json
+  - name: APP 1.7-1.9 Day-7 Tracker CSV (37 Screened Policies)
+    access_url: https://theaiconsultancy.com.au/datasets/au-app17-week1-tracker-2026-12-17.csv
+references:
+  - title: CERN Zenodo Archive (DOI 10.5281/zenodo.25075440)
+    reference: https://doi.org/10.5281/zenodo.25075440
+  - title: Methodology & Open Data Licence
+    reference: https://theaiconsultancy.com.au/terms/#open-data-licence
